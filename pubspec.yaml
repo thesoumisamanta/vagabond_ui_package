@@ -1,7 +1,9 @@
-name: vagabonbd_ui_package
-description: "A new Flutter package project."
+name: vagabond_ui_package
+description: "Reusable dark frosted-glass Flutter UI components, themes, and design tokens for the Vagabond ecosystem."
 version: 0.0.1
-homepage:
+homepage: https://github.com/thesoumisamanta/vagabond_ui_package
+repository: https://github.com/thesoumisamanta/vagabond_ui_package
+issue_tracker: https://github.com/thesoumisamanta/vagabond_ui_package/issues
 
 environment:
   sdk: ^3.12.2

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vagabonbd_ui_package/vagabonbd_ui_package.dart';
+import 'package:vagabond_ui_package/vagabond_ui_package.dart';
 
 void main() {
   test('VagabondColors contains correct color tokens', () {

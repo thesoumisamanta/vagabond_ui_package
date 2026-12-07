@@ -1,4 +1,4 @@
-# Vagabond UI Package (`vagabonbd_ui_package`)
+# Vagabond UI Package (`vagabond_ui_package`)
 
 The unified, production-grade Flutter design system and reusable UI component library for the **Vagabond** app ecosystem.
 
@@ -82,13 +82,12 @@ Designed with precision from the existing Vagabond dark frosted-glass visual aes
 In your `pubspec.yaml`:
 ```yaml
 dependencies:
-  vagabonbd_ui_package:
-    path: ../vagabonbd_ui_package
+  vagabond_ui_package: ^0.0.1
 ```
 
 ### 2. Import
 ```dart
-import 'package:vagabonbd_ui_package/vagabonbd_ui_package.dart';
+import 'package:vagabond_ui_package/vagabond_ui_package.dart';
 ```
 
 ### 3. Application Theme
